@@ -7,7 +7,7 @@
     "region": "South",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/10"
+    "debut": "/episodes/10"
   },
   {
     "id": 2,
@@ -17,12 +17,12 @@
     "region": "South",
     "notable_inhabitants": [
       "Braus family",
-      "https://api.attackontitanapi.com/characters/131",
-      "https://api.attackontitanapi.com/characters/147",
-      "https://api.attackontitanapi.com/characters/132"
+      "/characters/131",
+      "/characters/147",
+      "/characters/132"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/70"
+    "debut": "/episodes/70"
   },
   {
     "id": 3,
@@ -31,11 +31,11 @@
     "territory": "Wall Rose",
     "region": "East",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/126",
-      "https://api.attackontitanapi.com/characters/77"
+      "/characters/126",
+      "/characters/77"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/16"
+    "debut": "/episodes/16"
   },
   {
     "id": 4,
@@ -45,7 +45,7 @@
     "region": "Center",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/39"
+    "debut": "/episodes/39"
   },
   {
     "id": 5,
@@ -55,7 +55,7 @@
     "region": "South",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/27"
+    "debut": "/episodes/27"
   },
   {
     "id": 6,
@@ -65,7 +65,7 @@
     "region": "South",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/28"
+    "debut": "/episodes/28"
   },
   {
     "id": 7,
@@ -81,7 +81,7 @@
       "Anti-Marleyan Volunteers"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/57"
+    "debut": "/episodes/57"
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/18"
+    "debut": "/episodes/18"
   },
   {
     "id": 10,
@@ -111,7 +111,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/88"
+    "debut": "/episodes/88"
   },
   {
     "id": 11,
@@ -121,7 +121,7 @@
     "region": "Continental mainland",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/60"
+    "debut": "/episodes/60"
   },
   {
     "id": 12,
@@ -131,7 +131,7 @@
     "region": "Orient",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/63"
+    "debut": "/episodes/63"
   },
   {
     "id": 13,
@@ -141,7 +141,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/6"
+    "debut": "/episodes/6"
   },
   {
     "id": 14,
@@ -161,7 +161,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/88"
+    "debut": "/episodes/88"
   },
   {
     "id": 16,
@@ -181,7 +181,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/64"
+    "debut": "/episodes/64"
   },
   {
     "id": 18,
@@ -190,31 +190,31 @@
     "territory": "unknown",
     "region": "unknown",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/86",
-      "https://api.attackontitanapi.com/characters/88",
-      "https://api.attackontitanapi.com/characters/89",
-      "https://api.attackontitanapi.com/characters/90",
-      "https://api.attackontitanapi.com/characters/170",
-      "https://api.attackontitanapi.com/characters/169",
-      "https://api.attackontitanapi.com/characters/168",
-      "https://api.attackontitanapi.com/characters/87",
-      "https://api.attackontitanapi.com/characters/184",
-      "https://api.attackontitanapi.com/characters/181",
-      "https://api.attackontitanapi.com/characters/160",
-      "https://api.attackontitanapi.com/characters/177",
-      "https://api.attackontitanapi.com/characters/180",
-      "https://api.attackontitanapi.com/characters/178",
-      "https://api.attackontitanapi.com/characters/92",
-      "https://api.attackontitanapi.com/characters/96",
-      "https://api.attackontitanapi.com/characters/95",
-      "https://api.attackontitanapi.com/characters/93",
-      "https://api.attackontitanapi.com/characters/94",
-      "https://api.attackontitanapi.com/characters/91",
-      "https://api.attackontitanapi.com/characters/173",
+      "/characters/86",
+      "/characters/88",
+      "/characters/89",
+      "/characters/90",
+      "/characters/170",
+      "/characters/169",
+      "/characters/168",
+      "/characters/87",
+      "/characters/184",
+      "/characters/181",
+      "/characters/160",
+      "/characters/177",
+      "/characters/180",
+      "/characters/178",
+      "/characters/92",
+      "/characters/96",
+      "/characters/95",
+      "/characters/93",
+      "/characters/94",
+      "/characters/91",
+      "/characters/173",
       "Mrs. Jaeger"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/23"
+    "debut": "/episodes/23"
   },
   {
     "id": 19,
@@ -226,7 +226,7 @@
       "Eldians"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/57"
+    "debut": "/episodes/57"
   },
   {
     "id": 20,
@@ -236,7 +236,7 @@
     "region": "Continental mainland",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/60"
+    "debut": "/episodes/60"
   },
   {
     "id": 21,
@@ -256,7 +256,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/86"
+    "debut": "/episodes/86"
   },
   {
     "id": 23,
@@ -265,10 +265,10 @@
     "territory": "Wall Sina",
     "region": "North",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/63"
+      "/characters/63"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/45"
+    "debut": "/episodes/45"
   },
   {
     "id": 24,
@@ -284,7 +284,7 @@
       "Anti-Marleyan Volunteers"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/1"
+    "debut": "/episodes/1"
   },
   {
     "id": 25,
@@ -294,7 +294,7 @@
     "region": "South",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/27"
+    "debut": "/episodes/27"
   },
   {
     "id": 26,
@@ -304,7 +304,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/57"
+    "debut": "/episodes/57"
   },
   {
     "id": 27,
@@ -313,15 +313,15 @@
     "territory": "Wall Maria",
     "region": "South",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/188",
-      "https://api.attackontitanapi.com/characters/2",
-      "https://api.attackontitanapi.com/characters/1",
-      "https://api.attackontitanapi.com/characters/160",
-      "https://api.attackontitanapi.com/characters/161",
-      "https://api.attackontitanapi.com/characters/67"
+      "/characters/188",
+      "/characters/2",
+      "/characters/1",
+      "/characters/160",
+      "/characters/161",
+      "/characters/67"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/1"
+    "debut": "/episodes/1"
   },
   {
     "id": 28,
@@ -331,7 +331,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/3"
+    "debut": "/episodes/3"
   },
   {
     "id": 29,
@@ -340,17 +340,17 @@
     "territory": "Wall Sina",
     "region": "East",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/135",
-      "https://api.attackontitanapi.com/characters/134",
-      "https://api.attackontitanapi.com/characters/51",
-      "https://api.attackontitanapi.com/characters/52",
-      "https://api.attackontitanapi.com/characters/87",
-      "https://api.attackontitanapi.com/characters/157",
+      "/characters/135",
+      "/characters/134",
+      "/characters/51",
+      "/characters/52",
+      "/characters/87",
+      "/characters/157",
       "Pastor Nick",
-      "https://api.attackontitanapi.com/characters/15"
+      "/characters/15"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/23"
+    "debut": "/episodes/23"
   },
   {
     "id": 30,
@@ -359,13 +359,13 @@
     "territory": "Wall Rose",
     "region": "South",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/3",
-      "https://api.attackontitanapi.com/characters/130",
-      "https://api.attackontitanapi.com/characters/80",
-      "https://api.attackontitanapi.com/characters/151"
+      "/characters/3",
+      "/characters/130",
+      "/characters/80",
+      "/characters/151"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/3"
+    "debut": "/episodes/3"
   },
   {
     "id": 31,
@@ -374,10 +374,10 @@
     "territory": "Wall Sina",
     "region": "unknown",
     "notable_inhabitants": [
-      "https://api.attackontitanapi.com/characters/5",
-      "https://api.attackontitanapi.com/characters/57",
-      "https://api.attackontitanapi.com/characters/47",
-      "https://api.attackontitanapi.com/characters/49"
+      "/characters/5",
+      "/characters/57",
+      "/characters/47",
+      "/characters/49"
     ],
     "notable_former_inhabitants": [],
     "debut": "A Choice with No Regrets: Part One"
@@ -390,7 +390,7 @@
     "region": "North",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/42"
+    "debut": "/episodes/42"
   },
   {
     "id": 33,
@@ -400,7 +400,7 @@
     "region": "unknown",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/28"
+    "debut": "/episodes/28"
   },
   {
     "id": 34,
@@ -426,7 +426,7 @@
       "Anti-Marleyan Volunteers"
     ],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/1"
+    "debut": "/episodes/1"
   },
   {
     "id": 36,
@@ -436,6 +436,6 @@
     "region": "West",
     "notable_inhabitants": [],
     "notable_former_inhabitants": [],
-    "debut": "https://api.attackontitanapi.com/episodes/26"
+    "debut": "/episodes/26"
   }
 ]

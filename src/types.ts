@@ -15,7 +15,7 @@ export type Character = {
   alias: string[];
   species: string[];
   gender: string;
-  age: number;
+  age: number | string;
   height: string;
   relatives: Relative[];
   birthplace: string;
@@ -69,12 +69,14 @@ export type Titan = {
   allegiance: string;
 };
 
-export type DataResponse = {
+export type Resource = { id: number };
+
+export type DataResponse<T> = {
   info: {
     count: number;
     pages: number;
-    next_page: null | string;
-    prev_page: null | string;
+    next_page: string | null;
+    prev_page: string | null;
   };
-  results: Character[] | Episode[] | Location[] | Organization[] | Titan[];
+  results: T[];
 };
